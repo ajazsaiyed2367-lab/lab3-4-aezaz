@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <script src="js/script.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Customer Info</h1>
+  </header>
+  <main>
+    
+    <div id="left">
+      
+      <form name="custform" action="#" method="post" onsubmit=" return processForm()"> 
+        
+        <fieldset>
+          <legend> Add Customer Info</legend>
+          
+          <div>
+            <label>Customer Name: </label>
+            <input type="text" name="cname" id="cname" required/>  <!--✂️ removed placeholder="Enter your name"-->
+          </div>
+          
+          <div>
+          <label>Product Type: </label>
+          <select name="prod" id="prod">
+            <option> Laptop </option>
+            <option> Tablet </option>
+            <option> Phone </option>
+          </select>
+        </div>          
+        
+        <div>
+            <label>Quantity: </label>
+            <input type="number" name="qty" id="qty"/>
+        </div>
+
+                  
+        <div>
+            <label>Promo: </label>
+            <input type="text" name="promo" id="promo"/>  <!--✂️ removed placeholder="(Optional)"-->
+        </div>
+
+        <div>
+          <label>Postal Code: </label>
+          <input type="text" name="postal" id="postal"/>  <!--✂️ removed placeholder="A1B 3C4"-->
+        </div>
+
+        <div>
+          <label>Phone Number: </label>
+          <input type="text" name="phone" id="phone"/>  <!--✂️ removed placeholder="123 456 7890"-->
+        </div>        
+
+
+          <div id="formSubmit">
+            <input type="submit" value="Submit"/>
+            <input type="reset" value="Reset"/>
+          </div>
+
+        </fieldset>
+
+      </form>
+
+    </div>
+    
+    <div id="right"></div>
+  </main>
+
+
+</body>
+</html>
